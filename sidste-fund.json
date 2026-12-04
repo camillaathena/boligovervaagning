@@ -4,7 +4,6 @@
       "https://kereby.dk/",
       "https://kereby.dk/baeredygtighed",
       "https://kereby.dk/bolig/dantes-plads-4-4-th-1556-kobenhavn-v",
-      "https://kereby.dk/bolig/jagtvej-183-1-tv-2100-kobenhavn",
       "https://kereby.dk/bolig/norrebrogade-174-1-th-2200-kobenhavn-n",
       "https://kereby.dk/bolig/sortedam-dossering-45-5-tv-2200-kobenhavn-n",
       "https://kereby.dk/boliginfo",
@@ -30,7 +29,6 @@
     ],
     "adresser": [
       "Bredegrund 42, 2. tv, 2300 København S",
-      "Bredegrund 42, st. th, 2300 København S",
       "Christian IX's Gade 5, 2. tv, 1111 København K",
       "Dantes Plads 4, 4. th, 1556 København V",
       "Drogdensgade 4, 5., 2300 København S",
@@ -42,7 +40,6 @@
       "Nørrebrogade 30, 2. th, 2200 København N",
       "Oehlenschlægersgade 46, 2. tv, 1663 København V",
       "Sortedam Dossering 45, 5. tv, 2200 København N",
-      "Sølvgade 14, 3. th, 1307 København K",
       "Valby Langgade 75, 3. th, 2500 Valby",
       "Ved Klosteret 4, st. th, 2100 København Ø",
       "Åboulevard 48, 1. th, 2200 København N"
@@ -51,10 +48,23 @@
   "CEJ": {
     "links": [
       "https://udlejning.cej.dk/",
+      "https://udlejning.cej.dk/boliger/11c695cf75c045c792f2a58d81e80098",
+      "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+      "https://udlejning.cej.dk/boliger/23d8305e8e3d8453288d3afc6ca394c8",
+      "https://udlejning.cej.dk/boliger/6d08cd39cc244b488ce289d39fd54fd5",
+      "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+      "https://udlejning.cej.dk/find-bolig/filtrer?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
+      "https://udlejning.cej.dk/find-bolig/kort?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
       "https://udlejning.cej.dk/ofte-stillede-sporgsmal",
       "https://udlejning.cej.dk/om-os"
     ],
-    "adresser": []
+    "adresser": [
+      "Hovmestervej 33, st., th, 2400 København NV",
+      "Præstøvej 37A, st., 7, 4700 Næstved",
+      "Støberigade 8, 1., 11, 2450 København SV",
+      "Støberigade 8, 2., 19, 2450 København SV",
+      "Tomsgårdsvej 93, 1., tv, 2400 København NV"
+    ]
   },
   "CityApartment Vesterbro": {
     "links": [
