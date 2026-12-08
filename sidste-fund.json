@@ -49,10 +49,33 @@
   "CEJ": {
     "links": [
       "https://udlejning.cej.dk/",
+      "https://udlejning.cej.dk/boliger/057ea41c1e3a4ab7899e446e01a661de",
+      "https://udlejning.cej.dk/boliger/1ba3474446084e008ea280f1e0b65acf",
+      "https://udlejning.cej.dk/boliger/23d8305e8e3d8453288d3afc6ca394c8",
+      "https://udlejning.cej.dk/boliger/6d08cd39cc244b488ce289d39fd54fd5",
+      "https://udlejning.cej.dk/boliger/833d771a3077459fb682a425b4a6aaf3",
+      "https://udlejning.cej.dk/boliger/98150935c729405c82da89f52b859509",
+      "https://udlejning.cej.dk/boliger/9f33b157db184e6da1a114f3369db375",
+      "https://udlejning.cej.dk/boliger/d3b048cdbfa411ab3879c6e948f9e64b",
+      "https://udlejning.cej.dk/boliger/d482caab477b4271b44950d98981ea7f",
+      "https://udlejning.cej.dk/boliger/f35fdae763744178ad33facbf754386d",
+      "https://udlejning.cej.dk/find-bolig/filtrer?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
+      "https://udlejning.cej.dk/find-bolig/kort?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
       "https://udlejning.cej.dk/ofte-stillede-sporgsmal",
       "https://udlejning.cej.dk/om-os"
     ],
-    "adresser": []
+    "adresser": [
+      "Hovmestervej 33, st., th, 2400 København NV",
+      "Præstøvej 37A, st., 7, 4700 Næstved",
+      "Støberigade 8, 1., 11, 2450 København SV",
+      "Støberigade 8, 2., 9, 2450 København SV",
+      "Støberigade 8, 3., 18, 2450 København SV",
+      "Støberigade 8, 3., 4, 2450 København SV",
+      "Støberigade 8, 3., 50, 2450 København SV",
+      "Støberigade 8, 3., 9, 2450 København SV",
+      "Støberigade 8, 4., 7, 2450 København SV",
+      "Tomsgårdsvej 93, 1., tv, 2400 København NV"
+    ]
   },
   "CityApartment Vesterbro": {
     "links": [
@@ -95,6 +118,7 @@
       "https://cityapartment.dk/apartment-rentals-copenhagen",
       "https://cityapartment.dk/broenshoej-apartments",
       "https://cityapartment.dk/city-centre-apartments",
+      "https://cityapartment.dk/cityapartments/osterbrogade-91-3-tv",
       "https://cityapartment.dk/cityapartments/stockholmsgade-49-st",
       "https://cityapartment.dk/commercials",
       "https://cityapartment.dk/contact",
