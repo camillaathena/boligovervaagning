@@ -53,33 +53,10 @@
   "CEJ": {
     "links": [
       "https://udlejning.cej.dk/",
-      "https://udlejning.cej.dk/boliger/057ea41c1e3a4ab7899e446e01a661de",
-      "https://udlejning.cej.dk/boliger/1e597ec06d674f2188a0e93c7988663f",
-      "https://udlejning.cej.dk/boliger/6598100068eb44beab8d7894e489c0a7",
-      "https://udlejning.cej.dk/boliger/69824d705ece4e968fc33f931cae0e84",
-      "https://udlejning.cej.dk/boliger/833d771a3077459fb682a425b4a6aaf3",
-      "https://udlejning.cej.dk/boliger/98150935c729405c82da89f52b859509",
-      "https://udlejning.cej.dk/boliger/9f33b157db184e6da1a114f3369db375",
-      "https://udlejning.cej.dk/boliger/b3a185481c8ae535b3fdd18126bedb9e",
-      "https://udlejning.cej.dk/boliger/d482caab477b4271b44950d98981ea7f",
-      "https://udlejning.cej.dk/boliger/f35fdae763744178ad33facbf754386d",
-      "https://udlejning.cej.dk/find-bolig/filtrer?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
-      "https://udlejning.cej.dk/find-bolig/kort?collection=residences&monthlyPrice=0-10000&p=sj%C3%A6lland%2Ck%C3%B8benhavn",
       "https://udlejning.cej.dk/ofte-stillede-sporgsmal",
       "https://udlejning.cej.dk/om-os"
     ],
-    "adresser": [
-      "Rådmandsgade 8, 1., th, 2200 København N",
-      "Sigurdsgade 27C, 2200 København N",
-      "Støberigade 8, 2., 9, 2450 København SV",
-      "Støberigade 8, 3., 18, 2450 København SV",
-      "Støberigade 8, 3., 42, 2450 København SV",
-      "Støberigade 8, 3., 50, 2450 København SV",
-      "Støberigade 8, 3., 9, 2450 København SV",
-      "Støberigade 8, 4., 7, 2450 København SV",
-      "Ved Stigbordene 10, st., 3, 2450 København SV",
-      "Ved Stigbordene 14, 2., 5, 2450 København SV"
-    ]
+    "adresser": []
   },
   "CityApartment Vesterbro": {
     "links": [
